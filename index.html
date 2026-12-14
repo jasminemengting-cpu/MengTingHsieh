@@ -238,8 +238,8 @@ pts.forEach(([n,lo,la,big])=>{
  if(n!=='Taiwan'){const [hx,hy]=home;const mx=(hx+x)/2,my=Math.min(hy,y)-(n==='California'?110:30);
   const p=document.createElementNS(ns,'path');p.setAttribute('d',`M${hx},${hy} Q${mx},${my} ${x},${y}`);r.appendChild(p);}
  const c=document.createElementNS(ns,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',big?8:5);c.setAttribute('fill',big?'#00a862':'#7fe3b3');c.setAttribute('stroke','#0b3d2a');c.setAttribute('stroke-width','3');pg.appendChild(c);
- const t=document.createElementNS(ns,'text');const left=['Singapore','Malaysia','Thailand','Hong Kong'].includes(n);
- t.setAttribute('x',left?x-12:x+12);t.setAttribute('y',y+(n==='Malaysia'?14:n==='Shanghai'?-4:5));t.setAttribute('text-anchor',left?'end':'start');
+ const t=document.createElementNS(ns,'text');const left=['Hong Kong','California'].includes(n);
+ t.setAttribute('x',left?x-12:x+12);t.setAttribute('y',y+(n==='Malaysia'?4:n==='Singapore'?10:n==='Thailand'?2:n==='Shanghai'?-4:n==='California'?-12:5));t.setAttribute('text-anchor',left?'end':'start');
  t.setAttribute('fill',big?'#ffffff':'#c4d6cb');t.setAttribute('font-size',big?'16':'13');t.setAttribute('font-family','Inter,sans-serif');t.setAttribute('font-weight',big?'600':'400');t.textContent=n;pg.appendChild(t);
 });
 
