@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jasmine Hsieh</title>
+<meta name="claude:search" content="A personal portfolio website for a strategic operations and new venture development professional. Visitors read business results, career history, core capabilities, expandable case studies and a working approach, then find contact details. Clean white and deep green design with a route map of markets in the hero, like a consultant's or executive's personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#eef5f0);--soft:light-dark(#4a4f57,#a9b8ae);--mist:light-dark(#eafaf2,#0d2018);--green:light-dark(#00a862,#2bd48a);--deep:light-dark(#0b3d2a,#04100a);--line:light-dark(#dfe7e2,#1d3328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans TC",sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,110px) 0}
+.zh{color:var(--soft);font-size:15px;font-weight:400;margin-top:8px;display:block;font-family:"Noto Sans TC",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+nav b{font-family:"Space Grotesk";font-weight:600;font-size:18px;letter-spacing:.02em;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft);white-space:nowrap}
+nav .links a:hover{color:var(--ink);background:var(--mist)}
+@media(max-width:640px){nav .links a{padding:10px 8px;font-size:14px}nav b{font-size:16px}}
+</style>
+<nav><div class="wrap"><b>JASMINE HSIEH</b><div class="links"><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#eef5f0;padding:clamp(48px,7vw,88px) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .role{color:#7fe3b3;font-weight:600;font-size:15px;margin:0 0 18px}
+.hero h1{font-size:clamp(36px,5.4vw,58px)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#c4d6cb;margin:22px 0 10px;max-width:34em}
+.hero .focus{color:#9fb7a8;font-size:15px;margin:0 0 30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#00a862;color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{background:#00c070}
+.btn.ghost{background:transparent;border:1px solid #3b6a52;margin-left:8px}
+.hero .base{margin-top:26px;font-size:14px;color:#9fb7a8}
+.map{width:100%;height:auto;display:block}
+.stats{background:#00a862;color:#04140c;margin-top:clamp(40px,6vw,72px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.stat{padding:28px 20px 30px 0;border-right:1px solid rgba(4,20,12,.2);padding-left:20px}
+.stat:first-child{padding-left:0}.stat:last-child{border:0}
+.stat strong{display:block;font-family:"Space Grotesk";font-size:clamp(28px,3.4vw,42px);line-height:1}
+.stat span{display:block;margin-top:10px;font-size:15px;line-height:1.4}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding-left:0;border-right:0;border-bottom:1px solid rgba(4,20,12,.2)}}
+</style>
+<header class="hero" id="home">
+ <div class="wrap">
+  <div>
+   <p class="role">Strategic Operations &amp; New Venture Development</p>
+   <h1>Bridging industries. Connecting expertise. Turning vision into reality.</h1>
+   <p class="lead">Nine-plus years building new businesses, markets and partnerships across the United States and Asia.</p>
+   <p class="focus">International Business · Commercial Strategy · Resource Integration</p>
+   <a class="btn" href="#work">Explore my work →</a><a class="btn ghost" href="#contact">Get in touch</a>
+   <p class="base">Based in Taiwan. Working globally.</p>
+  </div>
+  <svg class="map" viewBox="0 0 560 360" role="img" aria-label="Map of markets worked in: California, Taiwan, Shanghai, Japan, South Korea, Hong Kong, Singapore, Malaysia and Thailand">
+   <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f5c45"/></pattern></defs>
+   <rect width="560" height="360" fill="url(#dots)" opacity=".7"/>
+   <g id="routes" fill="none" stroke="#7fe3b3" stroke-width="1.6" stroke-dasharray="4 5" opacity=".85"></g>
+   <g id="pins"></g>
+  </svg>
+ </div>
+ <div class="stats"><div class="wrap">
+  <div class="stat"><strong>US$1M</strong><span>First-year orders from a newly acquired client</span></div>
+  <div class="stat"><strong>NT$10M+</strong><span>Office renovation cost savings</span></div>
+  <div class="stat"><strong>Six figures USD</strong><span>Vineyard management savings in a single year</span></div>
+  <div class="stat"><strong>6 markets</strong><span>On-the-ground business development across Asia</span></div>
+ </div></div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,6vw,80px)}
+.about p{margin:0 0 18px;max-width:66ch;font-size:17px}
+.about p.big{font-family:"Space Grotesk";font-size:clamp(21px,2.2vw,26px);line-height:1.35;font-weight:500}
+.about p.big em{font-style:normal;color:var(--green)}
+.career{background:var(--mist);padding:clamp(48px,7vw,80px) 0}
+.career h3{font-size:24px;margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
+.step{background:var(--bg);border-radius:14px;padding:26px;border:1px solid var(--line)}
+.step .yr{font-size:14px;color:var(--soft)}
+.step h4{font-family:"Space Grotesk";font-size:26px;margin:6px 0 4px;font-weight:600}
+.step:last-child h4{color:var(--green)}
+.step .co{font-weight:600;margin:0 0 12px}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.bar{height:6px;border-radius:3px;background:var(--line);margin:14px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}
+@media(max-width:860px){.about .wrap,.steps{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about"><div class="wrap">
+ <div><h2>A cross-industry business operator<span class="zh">關於我</span></h2></div>
+ <div>
+  <p class="big">I don't specialise in one industry. I specialise in <em>walking into unfamiliar ones</em>, learning the business fast, and bringing the right people together to make it work.</p>
+  <p>I am a strategic operations and new venture development professional with over nine years of international business experience across the United States and Asia. My work has spanned manufacturing, international business development, agriculture, wine, asset redevelopment and digital business initiatives.</p>
+  <p>I value intellectual curiosity, independent thinking, commercial judgment and collaboration. Meaningful results come not from knowing everything, but from asking the right questions and respecting the expertise of others.</p>
+  <p>Based in Taiwan, I enjoy working internationally, exploring new markets, and taking on challenges that call for continuous learning and cross-disciplinary collaboration.</p>
+ </div>
+</div></section>
+<div class="career"><div class="wrap">
+ <h3>How the experience built up <span class="zh" style="display:inline;margin-left:8px">職涯發展</span></h3>
+ <div class="steps">
+  <div class="step"><span class="yr">2017 – 2019</span><h4>Understanding business</h4><div class="bar"><i style="width:33%"></i></div><p class="co">CFL Flooring · Shanghai</p><p>Operations of a large international manufacturer from the CEO's office: decision support, R&amp;D initiatives and cross-cultural collaboration.</p></div>
+  <div class="step"><span class="yr">2019 – 2024</span><h4>Generating business</h4><div class="bar"><i style="width:66%"></i></div><p class="co">Pet's More · Vice President, Sales</p><p>International market development, cold client acquisition, commercial negotiation, product development and lasting client relationships.</p></div>
+  <div class="step"><span class="yr">2024 – Present</span><h4>Building businesses</h4><div class="bar"><i style="width:100%"></i></div><p class="co">J&amp;S Lee Vineyard &amp; Winery Group</p><p>Cross-industry overseas investment, new venture building, global resource integration, asset redevelopment and business operations.</p></div>
+ </div>
+</div></div>
+
+<style>
+.caps .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.caps .head p{max-width:42ch;color:var(--soft);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cap{background:var(--bg);padding:30px 28px 32px}
+.cap svg{width:36px;height:36px;color:var(--green)}
+.cap h3{font-size:21px;margin:18px 0 4px}
+.cap .zh{margin:0 0 12px;font-size:14px}
+.cap p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="caps" id="capabilities"><div class="wrap">
+ <div class="head"><h2>Six core capabilities<span class="zh">核心專業能力</span></h2><p>What I bring to a new market, a new venture or a stalled project — proven across five industries.</p></div>
+ <div class="grid" id="capGrid"></div>
+</div></section>
+
+<style>
+.work{background:var(--deep);color:#eef5f0}
+.work .zh{color:#9fb7a8}
+.work .intro{color:#c4d6cb;max-width:58ch;margin:16px 0 40px}
+.cases{display:grid;gap:14px}
+details.case{background:#0f4a33;border-radius:16px;border:1px solid #1e5d43}
+:root[data-theme=dark] details.case{background:#0a2418}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) details.case{background:#0a2418}}
+details.case summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:20px;align-items:center;padding:24px 26px}
+details.case summary::-webkit-details-marker{display:none}
+.case .tag{font-size:14px;color:#7fe3b3}
+.case h3{font-size:clamp(21px,2.4vw,27px);margin:4px 0 4px}
+.case .meta{font-size:14px;color:#9fb7a8}
+.case .fig{font-family:"Space Grotesk";font-size:clamp(20px,2.4vw,28px);color:#7fe3b3;text-align:right;white-space:nowrap}
+.case .tog{width:40px;height:40px;border-radius:50%;border:1px solid #3b6a52;display:grid;place-items:center;font-size:22px;transition:transform .2s}
+details[open] .tog{transform:rotate(45deg)}
+.case .body{padding:0 26px 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;border-top:1px solid #1e5d43;padding-top:24px;margin:0 0 0}
+.case h5{font-size:14px;color:#7fe3b3;margin:0 0 8px;font-weight:600}
+.case .body p,.case .body li{color:#d5e3da;font-size:15.5px;margin:0 0 8px}
+.case ul{margin:0;padding-left:18px}
+.case .shows{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.case .shows span{font-size:13.5px;padding:6px 12px;border-radius:999px;background:rgba(127,227,179,.12);color:#bdf0d6}
+.flow{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.flow div{background:rgba(127,227,179,.1);border-top:3px solid #00a862;padding:10px;font-size:13.5px;line-height:1.35;color:#d5e3da;border-radius:0 0 8px 8px}
+.flow div b{display:block;color:#7fe3b3;font-size:13px}
+.kpis{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:28px}
+.kpis div strong{display:block;font-family:"Space Grotesk";font-size:28px;color:#fff}
+.kpis div span{font-size:14px;color:#9fb7a8}
+.mk{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.mk div{background:rgba(127,227,179,.1);padding:12px;border-radius:10px;font-size:14px;color:#d5e3da}
+.mk div b{display:block;color:#fff;font-family:"Space Grotesk";font-size:17px}
+@media(max-width:860px){.case .body{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.mk{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){details.case summary{grid-template-columns:minmax(0,1fr) auto;padding:20px}.case .fig{grid-column:1;grid-row:2;text-align:left}.case .tog{grid-column:2;grid-row:1}.case .body{padding:20px}.mk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="work" id="work"><div class="wrap">
+ <h2>Selected work<span class="zh">精選商業案例</span></h2>
+ <p class="intro">Real projects, real results. Open any case to see the business context, what I did and what it proves.</p>
+ <div class="cases" id="cases"></div>
+</div></section>
+
+<style>
+.approach .lines{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:44px;border-top:3px solid var(--green)}
+.ap{padding:22px 20px 0 0;position:relative}
+.ap::before{content:"";position:absolute;top:-10px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--green)}
+.ap h3{font-size:20px;margin:6px 0 8px}
+.ap p{margin:0;color:var(--soft);font-size:15px}
+.ap .q{display:block;font-size:14px;color:var(--green);font-weight:600;margin-top:12px}
+@media(max-width:860px){.approach .lines{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--green);gap:24px}.ap{padding:0 0 0 26px}.ap::before{top:4px;left:-10px}}
+</style>
+<section class="approach" id="approach"><div class="wrap">
+ <h2>From idea to execution<span class="zh">工作方法：從商業構想到實際執行</span></h2>
+ <div class="lines" id="apLines"></div>
+</div></section>
+
+<style>
+.contact{background:var(--green);color:#04140c}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact h2{font-size:clamp(32px,5vw,52px)}
+.contact .zh{color:#0b3d2a}
+.contact p{font-size:17px;max-width:46ch}
+.card{background:#04140c;color:#eef5f0;border-radius:18px;padding:28px}
+.card .row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #1e3b2c;flex-wrap:wrap}
+.card .row:last-child{border:0}
+.card .row span{color:#9fb7a8;font-size:14px}
+.card .row a,.card .row b{font-weight:500;color:#fff;overflow-wrap:anywhere}
+.card button{margin-top:16px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3b6a52;background:transparent;color:#7fe3b3;font:inherit;font-weight:600;cursor:pointer}
+.todo{color:#7fe3b3!important;font-weight:400!important}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:#04140c;color:#9fb7a8;font-size:14px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Let's build what's next<span class="zh">聯絡方式</span></h2>
+  <p>I'm looking for Taiwan-based roles with a global scope in strategic operations, new venture development and international business — and I'm open to frequent international travel.</p>
+ </div>
+ <div class="card">
+  <div class="row"><span>Email</span><a href="mailto:jasminemengting@gmail.com">jasminemengting@gmail.com</a></div>
+  <div class="row"><span>Phone</span><b>+886 953 378 628</b></div>
+  <div class="row"><span>LinkedIn</span><a href="https://www.linkedin.com/in/mengting-hsieh-570819395/" target="_blank" rel="noopener">linkedin.com/in/mengting-hsieh</a></div>
+  <div class="row"><span>Résumé</span><a href="Jasmine_Hsieh_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+  <button id="copy">Copy email address</button>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Jasmine Mengting Hsieh</span><span><a href="https://www.linkedin.com/in/mengting-hsieh-570819395/" target="_blank" rel="noopener">LinkedIn</a> · Taiwan · United States · Asia</span></div></footer>
+
+<script>
+{
+const ns='http://www.w3.org/2000/svg';
+// rough projection: lon 95..250 (west of US wraps), lat 0..45
+const P=(lon,lat)=>[(lon-95)/(245-95)*520+20,(48-lat)/48*330+15];
+const home=P(121.5,25),ca=P(237.5,38.5);
+const pts=[['Taiwan',121.5,25,1],['California',237.5,38.5,1],['Shanghai',121.5,31.2],['Japan',139.7,35.7],['South Korea',127,37.5],['Hong Kong',114.2,22.3],['Singapore',103.8,1.35],['Malaysia',101.7,3.1],['Thailand',100.5,13.7]];
+const r=document.getElementById('routes'),pg=document.getElementById('pins');
+pts.forEach(([n,lo,la,big])=>{
+ const [x,y]=P(lo,la);
+ if(n!=='Taiwan'){const [hx,hy]=home;const mx=(hx+x)/2,my=Math.min(hy,y)-(n==='California'?110:30);
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',`M${hx},${hy} Q${mx},${my} ${x},${y}`);r.appendChild(p);}
+ const c=document.createElementNS(ns,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',big?8:5);c.setAttribute('fill',big?'#00a862':'#7fe3b3');c.setAttribute('stroke','#0b3d2a');c.setAttribute('stroke-width','3');pg.appendChild(c);
+ const t=document.createElementNS(ns,'text');const left=['Singapore','Malaysia','Thailand','Hong Kong'].includes(n);
+ t.setAttribute('x',left?x-12:x+12);t.setAttribute('y',y+(n==='Malaysia'?14:n==='Shanghai'?-4:5));t.setAttribute('text-anchor',left?'end':'start');
+ t.setAttribute('fill',big?'#ffffff':'#c4d6cb');t.setAttribute('font-size',big?'16':'13');t.setAttribute('font-family','Inter,sans-serif');t.setAttribute('font-weight',big?'600':'400');t.textContent=n;pg.appendChild(t);
+});
+
+const ic={
+ learn:'<path d="M4 7l14-4 14 4-14 4z M10 9v7c0 2 4 4 8 4s8-2 8-4V9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+ venture:'<path d="M18 4c6 3 9 9 8 16l-4 4h-8l-4-4C9 13 12 7 18 4z M14 28l-3 5 M22 28l3 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="18" cy="14" r="3" fill="currentColor"/>',
+ judge:'<path d="M18 4v28 M8 32h20 M6 10h24 M6 10l-4 10h8z M30 10l-4 10h8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+ global:'<circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 18h28 M18 4c5 5 5 23 0 28 M18 4c-5 5-5 23 0 28" fill="none" stroke="currentColor" stroke-width="2.4"/>',
+ nego:'<path d="M3 16l7-7 8 4 8-4 7 7-9 9-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+ exec:'<circle cx="8" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="28" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="18" cy="27" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 13l5 10 M25 13l-5 10 M12 10h12" stroke="currentColor" stroke-width="2.4"/>'
+};
+const caps=[
+ ['learn','Rapid industry learning','跨產業快速學習','Building commercial understanding in unfamiliar industries and pinpointing the key problems and expertise they require.'],
+ ['venture','New venture development','新事業建立','Taking a business from investment idea through resource development to a working operating structure.'],
+ ['judge','Commercial judgment','商業判斷','Weighing partnership options, costs, risks and commercial feasibility before committing.'],
+ ['global','Global resource integration','全球資源整合','Finding and bringing together consultants, suppliers, legal and technical specialists.'],
+ ['nego','Strategic negotiation','策略談判','Business partnerships, supplier terms and cost optimisation, negotiated directly.'],
+ ['exec','Cross-functional execution','跨領域執行','Coordinating teams from different disciplines and cultures toward a shared business goal.']
+];
+document.getElementById('capGrid').innerHTML=caps.map(([i,t,z,d])=>`<div class="cap"><svg viewBox="0 0 36 36" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><span class="zh">${z}</span><p>${d}</p></div>`).join('');
+
+const shows=a=>`<div class="shows">${a.map(s=>`<span>${s}</span>`).join('')}</div>`;
+const cases=[
+ {tag:'Cross-industry new venture development',t:'From manufacturing to wine',m:'2024 – Present · United States',fig:'New venture',
+  body:`<div><h5>Business context</h5><p>The owner of Fugang Cowell Group, an established manufacturing group in Xiamen, set out to enter the U.S. wine industry and acquired vineyard assets — which meant building an industry network and operating system from nothing.</p></div>
+  <div><h5>My contribution</h5><ul><li>Rapidly learned an unfamiliar industry and the U.S. business environment</li><li>Built a local network of specialist advisors and partners</li><li>Sourced vineyard management companies, custom winemaking facilities and winemakers</li><li>Brought together legal, regulatory, agricultural and commercial resources</li><li>Contributed to brand and operating structure</li></ul></div>`+shows(['Corporate diversification','New venture development','Rapid industry learning'])},
+ {tag:'Strategic sourcing & cost optimisation',t:'Rethinking operational costs',m:'United States',fig:'Six figures USD saved',
+  body:`<div><h5>Business challenge</h5><p>Re-evaluate the existing vineyard management model, its scope of services and its cost structure.</p></div>
+  <div><h5>My contribution</h5><p>Market research, site visits, supplier development, specialist input, comparison of alternative proposals and commercial negotiation.</p></div>
+  <div class="kpis"><div><strong>Several hundred thousand USD</strong><span>Saved on vineyard management in a single year — excluding savings from other projects</span></div></div>`+shows(['Commercial negotiation','Strategic sourcing','Cost optimisation'])},
+ {tag:'Asset redevelopment & regulatory coordination',t:'Redeveloping an agricultural asset',m:'California, United States',fig:'VESCO permit',
+  body:`<div><h5>Business challenge</h5><p>An ageing vineyard required a fresh look at land use, replanting, technical expertise and government regulatory requirements.</p></div>
+  <div><h5>My contribution</h5><p>Coordinated vineyard consultants, technical specialists, legal advisors and county authorities to align the redevelopment plan.</p><h5 style="margin-top:16px">Team outcome</h5><p>Successfully secured a VESCO permit.</p></div>`+shows(['Asset redevelopment','Regulatory coordination','Stakeholder management'])},
+ {tag:'International business development',t:'Building a million-dollar client relationship',m:"Pet's More · United States",fig:'US$1M first year',
+  body:`<div class="kpis"><div><strong>US$1M</strong><span>First-year orders</span></div><div><strong>3 months</strong><span>From cold outreach to first order</span></div><div><strong>Ongoing</strong><span>Repeat orders continue today</span></div></div>
+  <div class="flow">${[['Research','Independent market research'],['Outreach','Cold calls &amp; email'],['Meet','Face-to-face at exhibitions'],['Listen','Client needs assessment'],['Develop','Collaborative product development'],['Close','Negotiation &amp; orders'],['Grow','Long-term relationship']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}</div>
+  <div style="grid-column:1/-1"><p>I independently handled client acquisition and all commercial communication; product development, production and delivery were delivered together with a cross-functional team of 13+ colleagues.</p></div>`+shows(['Revenue generation','Client acquisition','B2B sales','Commercial execution'])},
+ {tag:'International market development',t:'Global market exploration',m:'Asia · six markets',fig:'6 markets',
+  body:`<div class="mk">${[['Japan','Market exploration &amp; client development'],['South Korea','Market exploration &amp; client development'],['Hong Kong','Business opportunity scouting'],['Singapore','Prospective client development'],['Malaysia','Market exploration'],['Thailand','Business resource development']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}</div>
+  <div style="grid-column:1/-1"><h5>My contribution</h5><p>Travelled in person to each market to understand the local business environment, meet potential customers and explore partnership models and market-entry opportunities.</p></div>`+shows(['International business','Market exploration','Cross-cultural communication'])},
+ {tag:'Office renovation & cost management',t:'Integrating design, construction & commercial decisions',m:'Taipei, Taiwan',fig:'NT$10M+ saved',
+  body:`<div class="kpis"><div><strong>NT$10M+</strong><span>Project cost savings</span></div><div><strong>18 months</strong><span>Project duration</span></div></div>
+  <div><h5>Business challenge</h5><p>While building the new U.S. venture, I concurrently coordinated the renovation of an entire office building in Taipei.</p></div>
+  <div><h5>My contribution</h5><p>Cross-disciplinary communication, project coordination, commercial terms and cost management.</p></div>`+shows(['Multi-project management','Cost control','External resource coordination'])},
+ {tag:'Brand, digital infrastructure & AI ecosystem',t:'Designing an integrated business ecosystem',m:'LUMIST · Ongoing',fig:'In progress',
+  body:`<div><h5>Scope</h5><p>A conceptual business architecture linking brand, digital presence and AI tools. Shown as a concept — not the company's actual private system architecture.</p></div>
+  <div><h5>My contribution</h5><p>Working with the CEO and creative specialists on brand naming, positioning, label design and marketing planning; contributing to website design and AI ecosystem planning.</p></div>`+shows(['Brand development','Digital strategy','AI ecosystem planning'])}
+];
+document.getElementById('cases').innerHTML=cases.map((c,i)=>`<details class="case" id="case-${i+1}"><summary><div><span class="tag">${c.tag}</span><h3>${c.t}</h3><span class="meta">${c.m}</span></div><span class="fig">${c.fig}</span><span class="tog" aria-hidden="true">+</span></summary><div class="body">${c.body}</div></details>`).join('');
+document.getElementById('case-1').open=true;
+
+const ap=[
+ ['Understand','Learn the industry, the market and what the owner is really trying to achieve.','What does success look like?'],
+ ['Find the experts','Identify the specialists, partners and suppliers the problem actually needs.','Who already knows this best?'],
+ ['Evaluate','Compare options on cost, risk and commercial feasibility.','Is this the right deal?'],
+ ['Negotiate','Secure terms that work for both sides and protect the business.','Where is the value?'],
+ ['Execute together','Coordinate people across disciplines and cultures until it is delivered.','Who owns the next step?']
+];
+document.getElementById('apLines').innerHTML=ap.map(([t,d,q])=>`<div class="ap"><h3>${t}</h3><p>${d}</p><span class="q">${q}</span></div>`).join('');
+
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('jasminemengting@gmail.com');b.textContent='Copied ✓'}catch(e){b.textContent='jasminemengting@gmail.com'}});
+}
+</script>
+</body>
+</html>
