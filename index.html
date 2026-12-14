@@ -40,10 +40,9 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
 .hero{background:var(--deep);color:#eef5f0;padding:clamp(48px,7vw,88px) 0 0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .name{font-family:"Space Grotesk";font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:.04em;margin:0 0 6px;color:#fff}
-.visual{position:relative;display:grid;place-items:center}
-.visual .map{position:absolute;inset:0;margin:auto;opacity:.75}
-@media(max-width:1100px){.visual .map text{display:none}}
-.photo{position:relative;width:min(340px,72%);aspect-ratio:1;object-fit:cover;border-radius:24px;border:6px solid #00a862;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.id{display:flex;align-items:center;gap:16px;margin:0 0 22px}
+.id img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid #00a862;flex:none}
+.id .name{margin:0 0 4px}.id .role{margin:0}
 .hero .role{color:#7fe3b3;font-weight:600;font-size:15px;margin:0 0 18px}
 .hero h1{font-size:clamp(36px,5.4vw,58px)}
 .hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#c4d6cb;margin:22px 0 10px;max-width:34em}
@@ -64,23 +63,19 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
 <header class="hero" id="home">
  <div class="wrap">
   <div>
-   <p class="name">MENG TING HSIEH (JASMINE)</p>
-   <p class="role">Strategic Operations &amp; New Venture Development</p>
+   <div class="id"><img src="photo.jpg" alt="Portrait of Meng Ting Hsieh (Jasmine)" width="76" height="76"><div><p class="name">MENG TING HSIEH (JASMINE)</p><p class="role">Strategic Operations &amp; New Venture Development</p></div></div>
    <h1>Bridging industries. Connecting expertise. Turning vision into reality.</h1>
    <p class="lead">Nine-plus years building new businesses, markets and partnerships across the United States and Asia.</p>
    <p class="focus">International Business · Commercial Strategy · Resource Integration</p>
    <a class="btn" href="#work">Explore my work →</a><a class="btn ghost" href="#contact">Get in touch</a>
    <p class="base">Based in Taiwan. Working globally.</p>
   </div>
-  <div class="visual">
   <svg class="map" viewBox="0 0 560 360" role="img" aria-label="Map of markets worked in: California, Taiwan, Shanghai, Japan, South Korea, Hong Kong, Singapore, Malaysia and Thailand">
    <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f5c45"/></pattern></defs>
    <rect width="560" height="360" fill="url(#dots)" opacity=".7"/>
    <g id="routes" fill="none" stroke="#7fe3b3" stroke-width="1.6" stroke-dasharray="4 5" opacity=".85"></g>
    <g id="pins"></g>
   </svg>
-  <img class="photo" src="photo.jpg" alt="Portrait of Meng Ting Hsieh (Jasmine)" width="640" height="640">
-  </div>
  </div>
  <div class="stats"><div class="wrap">
   <div class="stat"><strong>US$1M</strong><span>First-year orders from a newly acquired client</span></div>
@@ -92,6 +87,8 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
 
 <style>
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,6vw,80px)}
+.portrait{width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:20px;margin-top:28px;display:block}
+@media(max-width:860px){.portrait{max-width:220px}}
 .about p{margin:0 0 18px;max-width:66ch;font-size:17px}
 .about p.big{font-family:"Space Grotesk";font-size:clamp(21px,2.2vw,26px);line-height:1.35;font-weight:500}
 .about p.big em{font-style:normal;color:var(--green)}
@@ -108,7 +105,7 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
 @media(max-width:860px){.about .wrap,.steps{grid-template-columns:1fr}}
 </style>
 <section class="about" id="about"><div class="wrap">
- <div><h2>A cross-industry business operator<span class="zh">關於我</span></h2></div>
+ <div><h2>A cross-industry business operator<span class="zh">關於我</span></h2><img class="portrait" src="photo.jpg" alt="Meng Ting Hsieh (Jasmine)" width="640" height="640" loading="lazy"></div>
  <div>
   <p class="big">I don't specialise in one industry. I specialise in <em>walking into unfamiliar ones</em>, learning the business fast, and bringing the right people together to make it work.</p>
   <p>I am a strategic operations and new venture development professional with over nine years of international business experience across the United States and Asia. My work has spanned manufacturing, international business development, agriculture, wine, asset redevelopment and digital business initiatives.</p>
