@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jasmine Hsieh</title>
+<title>Meng Ting Hsieh (Jasmine)</title>
 <meta name="claude:search" content="A personal portfolio website for a strategic operations and new venture development professional. Visitors read business results, career history, core capabilities, expandable case studies and a working approach, then find contact details. Clean white and deep green design with a route map of markets in the hero, like a consultant's or executive's personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
@@ -28,17 +28,21 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 <style>
 nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-nav b{font-family:"Space Grotesk";font-weight:600;font-size:18px;letter-spacing:.02em;white-space:nowrap}
+nav b{font-family:"Space Grotesk";font-weight:600;font-size:17px;letter-spacing:.02em}
 nav .links{display:flex;gap:4px;overflow-x:auto}
 nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft);white-space:nowrap}
 nav .links a:hover{color:var(--ink);background:var(--mist)}
-@media(max-width:640px){nav .links a{padding:10px 8px;font-size:14px}nav b{font-size:16px}}
+@media(max-width:640px){nav .links a{padding:10px 6px;font-size:13.5px}nav b{font-size:13px;line-height:1.2}}
 </style>
-<nav><div class="wrap"><b>JASMINE HSIEH</b><div class="links"><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>MENG TING HSIEH (JASMINE)</b><div class="links"><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--deep);color:#eef5f0;padding:clamp(48px,7vw,88px) 0 0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .name{font-family:"Space Grotesk";font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:.04em;margin:0 0 6px;color:#fff}
+.visual{position:relative;display:grid;place-items:center}
+.visual .map{position:absolute;inset:0;margin:auto;opacity:.75}
+.photo{position:relative;width:min(340px,72%);aspect-ratio:1;object-fit:cover;border-radius:24px;border:6px solid #00a862;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .hero .role{color:#7fe3b3;font-weight:600;font-size:15px;margin:0 0 18px}
 .hero h1{font-size:clamp(36px,5.4vw,58px)}
 .hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#c4d6cb;margin:22px 0 10px;max-width:34em}
@@ -59,6 +63,7 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
 <header class="hero" id="home">
  <div class="wrap">
   <div>
+   <p class="name">MENG TING HSIEH (JASMINE)</p>
    <p class="role">Strategic Operations &amp; New Venture Development</p>
    <h1>Bridging industries. Connecting expertise. Turning vision into reality.</h1>
    <p class="lead">Nine-plus years building new businesses, markets and partnerships across the United States and Asia.</p>
@@ -66,12 +71,15 @@ nav .links a:hover{color:var(--ink);background:var(--mist)}
    <a class="btn" href="#work">Explore my work →</a><a class="btn ghost" href="#contact">Get in touch</a>
    <p class="base">Based in Taiwan. Working globally.</p>
   </div>
+  <div class="visual">
   <svg class="map" viewBox="0 0 560 360" role="img" aria-label="Map of markets worked in: California, Taiwan, Shanghai, Japan, South Korea, Hong Kong, Singapore, Malaysia and Thailand">
    <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f5c45"/></pattern></defs>
    <rect width="560" height="360" fill="url(#dots)" opacity=".7"/>
    <g id="routes" fill="none" stroke="#7fe3b3" stroke-width="1.6" stroke-dasharray="4 5" opacity=".85"></g>
    <g id="pins"></g>
   </svg>
+  <img class="photo" src="photo.jpg" alt="Portrait of Meng Ting Hsieh (Jasmine)" width="640" height="640">
+  </div>
  </div>
  <div class="stats"><div class="wrap">
   <div class="stat"><strong>US$1M</strong><span>First-year orders from a newly acquired client</span></div>
@@ -217,7 +225,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <button id="copy">Copy email address</button>
  </div>
 </div></section>
-<footer><div class="wrap"><span>© 2026 Jasmine Mengting Hsieh</span><span><a href="https://www.linkedin.com/in/mengting-hsieh-570819395/" target="_blank" rel="noopener">LinkedIn</a> · Taiwan · United States · Asia</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Meng Ting Hsieh (Jasmine)</span><span><a href="https://www.linkedin.com/in/mengting-hsieh-570819395/" target="_blank" rel="noopener">LinkedIn</a> · Taiwan · United States · Asia</span></div></footer>
 
 <script>
 {
